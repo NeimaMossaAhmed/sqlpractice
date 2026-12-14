@@ -1,0 +1,20 @@
+{
+  "name": "mysqlpractice",
+  "version": "1.0.0",
+  "description": "this is SQL practice",
+  "license": "ISC",
+  "author": "Neima",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.26.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
