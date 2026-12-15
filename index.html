@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add iPhone Product</title>
+  </head>
+  <body>
+    <h2>Add iPhone Product Details</h2>
+
+    <!-- Make sure the port (3000) and route (/add-product) match app.js -->
+    <form action="http://localhost:3000/add-product" method="POST">
+      <h3>Products Table</h3>
+      <label>
+        Product Name:
+        <input type="text" name="product_name" required /> </label
+      ><br /><br />
+
+      <label>
+        Product URL:
+        <input type="url" name="product_url" /> </label
+      ><br /><br />
+
+      <h3>Product Description Table</h3>
+      <label>
+        Brief Description:
+        <input type="text" name="product_brief_description" /> </label
+      ><br /><br />
+
+      <label>
+        Full Description:
+        <textarea
+          name="product_description"
+          rows="4"
+          cols="40"
+        ></textarea></label
+      ><br /><br />
+
+      <label>
+        Product Image URL:
+        <input type="url" name="product_img" /> </label
+      ><br /><br />
+
+      <label>
+        Product Link:
+        <input type="url" name="product_link" /> </label
+      ><br /><br />
+
+      <h3>Product Price Table</h3>
+      <label>
+        Starting Price (number):
+        <input type="number" name="starting_price" /> </label
+      ><br /><br />
+
+      <label>
+        Price Range:
+        <input
+          type="text"
+          name="price_range"
+          placeholder="e.g. From $18.70/mo. or $449 with trade-in."
+        /> </label
+      ><br /><br />
+
+      <button type="submit">Add Product</button>
+    </form>
+  </body>
+</html>
